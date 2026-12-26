@@ -1,0 +1,2 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,discount,source_system,net_revenue
+O00101,C0154,P0052,2026-12-25,5,214.07,0.0,store,1070.35

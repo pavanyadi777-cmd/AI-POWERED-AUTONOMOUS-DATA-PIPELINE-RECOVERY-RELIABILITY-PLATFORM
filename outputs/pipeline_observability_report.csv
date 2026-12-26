@@ -1,0 +1,7 @@
+run_id,pipeline_name,duration_seconds,duration_minutes,rows_read,rows_written,rows_rejected,count_mismatch,mismatch_status,load_completion_pct,total_tasks,failed_tasks,failure_stage,incomplete_stages,error_count,warning_count,total_quality_failures,quality_failure_pct,error_messages,status,final_run_status
+RUN-001,orders_pipeline,1080.0,18.0,500,320,0,180,UNACCOUNTED RECORDS,64.0,4,1,load,load,1,0,180,36.0,Expected 500 rows but only 320 rows committed to target.,FAILED,FAILED
+RUN-002,orders_pipeline,720.0,12.0,500,501,0,-1,EXCESS RECORDS,100.2,4,0,None recorded,None recorded,0,1,1,0.2,No errors recorded,WARNING,WARNING
+RUN-003,payments_pipeline,540.0,9.0,500,350,0,150,UNACCOUNTED RECORDS,70.0,4,0,None recorded,None recorded,1,0,17,3.4,Successful payment count and order totals do not reconcile.,WARNING,WARNING
+RUN-004,orders_pipeline,240.0,4.0,500,0,0,500,UNACCOUNTED RECORDS,0.0,4,1,schema_check,schema_check,1,0,1,12.5,Expected unit_price; source field arrived as unit_cost with changed type.,FAILED,FAILED
+RUN-005,orders_pipeline,360.0,6.0,500,500,0,0,MATCHED,100.0,4,0,None recorded,None recorded,0,1,2,0.4,No errors recorded,WARNING,WARNING
+RUN-006,quality_pipeline,480.0,8.0,500,492,8,0,MATCHED,98.4,4,0,None recorded,quality_check,0,1,8,1.6,No errors recorded,WARNING,WARNING

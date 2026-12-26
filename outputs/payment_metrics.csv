@@ -1,0 +1,8 @@
+Metric,Value
+Expected Order Amount,288514.56999999995
+Actual Payment Amount,137839.2
+Payment Amount Difference,150675.37
+Missing Payments,235.0
+Multiple Payment References,1.0
+Amount Mismatches,210.0
+Total Affected Orders,445.0

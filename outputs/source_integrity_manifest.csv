@@ -1,0 +1,10 @@
+file_name,file_path,file_size_bytes,sha256,recorded_at
+data_quality_results.csv,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/data_quality_results.csv,295,6b3931931b0a8e5c04281c92e3a145d03780ffcff20a2b35a4667135a8ff1801,2026-12-26T07:05:52.733198+00:00
+inventory_snapshot.csv,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/inventory_snapshot.csv,1542,985b7bbbcedabece71e3eaecd8b731c9200491146a13a1fa25dedccecc02b9a8,2026-12-26T07:05:52.733445+00:00
+orders_batch.csv,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/orders_batch.csv,24491,e2ef00ea68b3c11beccfc13b97ebc87618c53f35ac67e2ee22f082adae846397,2026-12-26T07:05:52.733733+00:00
+payments_batch.csv,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/payments_batch.csv,17915,5c9944219e93628c2ffeed719933abc1369ae39336abea777fecce0b999e0e98,2026-12-26T07:05:52.733985+00:00
+pipeline_config.json,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/pipeline_config.json,873,319aa55fef02992e26f4809a5055a7ee4b60613f09a9c52a0d26f3780f5ead8b,2026-12-26T07:05:52.734202+00:00
+pipeline_logs.csv,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/pipeline_logs.csv,798,f9dd6999d4c37f40b0486c1540238f1adc313f8fd2f96b738bcabb76f1ff787e,2026-12-26T07:05:52.734379+00:00
+pipeline_runs.csv,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/pipeline_runs.csv,618,bfb48c530c7203560c78270ff019af0a5d917732923ea1839d42b0ec7f2edcf3,2026-12-26T07:05:52.734550+00:00
+pipeline_tasks.csv,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/pipeline_tasks.csv,1209,7a6ad876b99ebac003fc042df6232a2fa3ce80ce99d71f8b5a164f196bef370f,2026-12-26T07:05:52.734760+00:00
+schema_contract.json,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/schema_contract.json,229,83d5d8359ca30d1e32a462ac55f3a6b059e3a91401f82f5a261f233c82d8c10f,2026-12-26T07:05:52.735070+00:00

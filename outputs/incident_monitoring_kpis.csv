@@ -1,0 +1,9 @@
+metric,value
+Total Incident Categories,6.0
+Detected Incident Categories,5.0
+Total Incident Occurrences,5.0
+Critical Incidents,1.0
+High Severity Incidents,3.0
+Medium Severity Incidents,1.0
+Low Severity Incidents,0.0
+Detection Coverage Percentage,83.33

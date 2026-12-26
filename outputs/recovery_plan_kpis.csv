@@ -1,0 +1,2 @@
+total_detected_incidents,total_recovery_plans,pending_approval_plans,blocked_plans,manual_review_plans,critical_recovery_plans,high_risk_recovery_plans,approved_plans,executed_plans
+5,5,0,5,0,2,2,0,0

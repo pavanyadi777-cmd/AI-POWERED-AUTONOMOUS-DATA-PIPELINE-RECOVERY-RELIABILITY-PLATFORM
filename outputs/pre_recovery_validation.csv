@@ -1,0 +1,51 @@
+recovery_plan_id,incident_id,validation_check,status,validation_phase
+NS-RP-BABC02AAFF9F,INC-01,Plan integrity verified,PASS,PLANNING
+NS-RP-BABC02AAFF9F,INC-01,Operation policy validated,FAIL,PLANNING
+NS-RP-BABC02AAFF9F,INC-01,Human approval required,PASS,PLANNING
+NS-RP-BABC02AAFF9F,INC-01,Local simulation mode,PASS,PLANNING
+NS-RP-BABC02AAFF9F,INC-01,Source modification prohibited,PASS,PLANNING
+NS-RP-BABC02AAFF9F,INC-01,Automatic execution disabled,PASS,PLANNING
+NS-RP-BABC02AAFF9F,INC-01,Recovery steps available,PASS,PLANNING
+NS-RP-BABC02AAFF9F,INC-01,Rollback strategy available,PASS,PLANNING
+NS-RP-BABC02AAFF9F,INC-01,Plan eligible for approval,FAIL,PLANNING
+NS-RP-BABC02AAFF9F,INC-01,Alternative recovery procedure approved,PENDING,BEFORE SIMULATION
+NS-RP-CD2D1B9FBFE4,INC-03,Plan integrity verified,PASS,PLANNING
+NS-RP-CD2D1B9FBFE4,INC-03,Operation policy validated,FAIL,PLANNING
+NS-RP-CD2D1B9FBFE4,INC-03,Human approval required,PASS,PLANNING
+NS-RP-CD2D1B9FBFE4,INC-03,Local simulation mode,PASS,PLANNING
+NS-RP-CD2D1B9FBFE4,INC-03,Source modification prohibited,PASS,PLANNING
+NS-RP-CD2D1B9FBFE4,INC-03,Automatic execution disabled,PASS,PLANNING
+NS-RP-CD2D1B9FBFE4,INC-03,Recovery steps available,PASS,PLANNING
+NS-RP-CD2D1B9FBFE4,INC-03,Rollback strategy available,PASS,PLANNING
+NS-RP-CD2D1B9FBFE4,INC-03,Plan eligible for approval,FAIL,PLANNING
+NS-RP-CD2D1B9FBFE4,INC-03,Alternative recovery procedure approved,PENDING,BEFORE SIMULATION
+NS-RP-0C8DA6356E8E,INC-02,Plan integrity verified,PASS,PLANNING
+NS-RP-0C8DA6356E8E,INC-02,Operation policy validated,FAIL,PLANNING
+NS-RP-0C8DA6356E8E,INC-02,Human approval required,PASS,PLANNING
+NS-RP-0C8DA6356E8E,INC-02,Local simulation mode,PASS,PLANNING
+NS-RP-0C8DA6356E8E,INC-02,Source modification prohibited,PASS,PLANNING
+NS-RP-0C8DA6356E8E,INC-02,Automatic execution disabled,PASS,PLANNING
+NS-RP-0C8DA6356E8E,INC-02,Recovery steps available,PASS,PLANNING
+NS-RP-0C8DA6356E8E,INC-02,Rollback strategy available,PASS,PLANNING
+NS-RP-0C8DA6356E8E,INC-02,Plan eligible for approval,FAIL,PLANNING
+NS-RP-0C8DA6356E8E,INC-02,Alternative recovery procedure approved,PENDING,BEFORE SIMULATION
+NS-RP-F7DED2A69DEE,INC-04,Plan integrity verified,PASS,PLANNING
+NS-RP-F7DED2A69DEE,INC-04,Operation policy validated,FAIL,PLANNING
+NS-RP-F7DED2A69DEE,INC-04,Human approval required,PASS,PLANNING
+NS-RP-F7DED2A69DEE,INC-04,Local simulation mode,PASS,PLANNING
+NS-RP-F7DED2A69DEE,INC-04,Source modification prohibited,PASS,PLANNING
+NS-RP-F7DED2A69DEE,INC-04,Automatic execution disabled,PASS,PLANNING
+NS-RP-F7DED2A69DEE,INC-04,Recovery steps available,PASS,PLANNING
+NS-RP-F7DED2A69DEE,INC-04,Rollback strategy available,PASS,PLANNING
+NS-RP-F7DED2A69DEE,INC-04,Plan eligible for approval,FAIL,PLANNING
+NS-RP-F7DED2A69DEE,INC-04,Alternative recovery procedure approved,PENDING,BEFORE SIMULATION
+NS-RP-3DB683EA644E,INC-05,Plan integrity verified,PASS,PLANNING
+NS-RP-3DB683EA644E,INC-05,Operation policy validated,FAIL,PLANNING
+NS-RP-3DB683EA644E,INC-05,Human approval required,PASS,PLANNING
+NS-RP-3DB683EA644E,INC-05,Local simulation mode,PASS,PLANNING
+NS-RP-3DB683EA644E,INC-05,Source modification prohibited,PASS,PLANNING
+NS-RP-3DB683EA644E,INC-05,Automatic execution disabled,PASS,PLANNING
+NS-RP-3DB683EA644E,INC-05,Recovery steps available,PASS,PLANNING
+NS-RP-3DB683EA644E,INC-05,Rollback strategy available,PASS,PLANNING
+NS-RP-3DB683EA644E,INC-05,Plan eligible for approval,FAIL,PLANNING
+NS-RP-3DB683EA644E,INC-05,Alternative recovery procedure approved,PENDING,BEFORE SIMULATION

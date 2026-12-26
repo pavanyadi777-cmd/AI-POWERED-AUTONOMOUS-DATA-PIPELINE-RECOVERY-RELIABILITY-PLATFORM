@@ -1,0 +1,7 @@
+validation_test,status
+All detected categories assessed,FAIL
+Unique business impact references,PASS
+Valid business risk classifications,PASS
+Human approval requirement,PASS
+No negative financial exposure,PASS
+Financial exposure overlap warning,PASS

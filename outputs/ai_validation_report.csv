@@ -1,0 +1,9 @@
+test_name,status,details
+Incident Coverage,PASS,"Expected: 5, Analysed: 5"
+Required Output Fields,PASS,Check mandatory root cause analysis fields
+Confidence Score Validation,PASS,Confidence scores must be between 0 and 1
+Analysis Method Validation,PASS,Only approved analysis methods are allowed
+Human Approval Requirement,PASS,All recommendations must require human approval
+AI Unavailability Simulation,PASS,Fallback handled 5 incidents
+API Exception Handling,PASS,Simulated API failure triggers fallback
+Invalid AI Response Rejection,PASS,Incomplete or invalid AI responses must be rejected

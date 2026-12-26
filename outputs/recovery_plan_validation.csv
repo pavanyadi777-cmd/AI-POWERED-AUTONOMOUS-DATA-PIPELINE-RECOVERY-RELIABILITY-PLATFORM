@@ -1,0 +1,8 @@
+validation_test,status
+Recovery plan generated for every incident,PASS
+Unique recovery plan identifiers,PASS
+Human approval required for all plans,PASS
+No automatic execution authorization,PASS
+All recovery plans remain unexecuted,PASS
+Pending approval operations are allowlisted,PASS
+Plan integrity hash available,PASS

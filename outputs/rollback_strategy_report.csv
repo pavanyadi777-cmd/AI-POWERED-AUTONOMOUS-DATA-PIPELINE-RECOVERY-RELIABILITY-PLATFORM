@@ -1,0 +1,6 @@
+recovery_plan_id,incident_id,recovery_operation,backup_required,backup_status,rollback_strategy,rollback_trigger,rollback_scope,rollback_status
+NS-RP-BABC02AAFF9F,INC-01,NONE,True,PENDING SIMULATION,Restore simulation destination from pre-recovery backup,Execution failure or post-validation failure,SIMULATION FILES ONLY,NOT EXECUTED
+NS-RP-CD2D1B9FBFE4,INC-03,NONE,True,PENDING SIMULATION,Discard generated reconciliation outputs and restore previous report version if required,Execution failure or post-validation failure,SIMULATION FILES ONLY,NOT EXECUTED
+NS-RP-0C8DA6356E8E,INC-02,NONE,True,PENDING SIMULATION,Restore simulation copy using original backup,Execution failure or post-validation failure,SIMULATION FILES ONLY,NOT EXECUTED
+NS-RP-F7DED2A69DEE,INC-04,NONE,True,PENDING SIMULATION,Restore original simulation schema and dataset backup,Execution failure or post-validation failure,SIMULATION FILES ONLY,NOT EXECUTED
+NS-RP-3DB683EA644E,INC-05,NONE,True,PENDING SIMULATION,Restore pre-backfill simulation destination and metadata,Execution failure or post-validation failure,SIMULATION FILES ONLY,NOT EXECUTED

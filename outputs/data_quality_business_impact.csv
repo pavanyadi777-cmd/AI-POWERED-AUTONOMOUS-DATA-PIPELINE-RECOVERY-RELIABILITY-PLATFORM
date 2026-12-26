@@ -1,0 +1,2 @@
+breached_rule_occurrences,unique_breached_rules,total_record_checks,total_failed_checks,failure_percentage,maximum_failure_percentage,affected_pipeline_runs,unaccounted_records,estimated_revenue_exposure,business_risk
+0,0,0,0,0,0,0,,,LOW

@@ -1,0 +1,2 @@
+total_quality_checks,total_record_checks,total_failed_checks,overall_failure_percentage,configured_threshold,threshold_breaches,invalid_count_entries
+6,2509,209,8.33,60.0,0,0

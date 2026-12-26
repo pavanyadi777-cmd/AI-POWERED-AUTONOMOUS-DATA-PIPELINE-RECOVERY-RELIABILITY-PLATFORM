@@ -1,0 +1,7 @@
+incident_id,incident_name,detection_status,occurrences,highest_severity
+INC-01,Partial Pipeline Load,DETECTED,1,CRITICAL
+INC-02,Duplicate Batch After Retry,DETECTED,1,HIGH
+INC-03,Payment Reconciliation Mismatch,DETECTED,1,HIGH
+INC-04,Schema Drift,DETECTED,1,HIGH
+INC-05,Late-Arriving Data,DETECTED,1,MEDIUM
+INC-06,Data Quality Threshold Breach,NOT DETECTED,0,N/A

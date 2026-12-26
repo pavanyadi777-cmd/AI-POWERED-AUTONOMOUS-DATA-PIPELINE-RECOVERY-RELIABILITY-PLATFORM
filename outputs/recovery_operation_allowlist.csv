@@ -1,0 +1,11 @@
+operation,description,configured_permission,locally_supported,operation_status,human_approval_required,execution_mode
+RETRY_FAILED_TASK,Retry a failed pipeline task,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY
+REPLAY_MISSING_RECORDS,Replay missing records into a simulation copy,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY
+DEDUPLICATE_RECORDS,Remove confirmed duplicates from a simulation copy,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY
+RECONCILE_PAYMENTS,Generate a payment reconciliation report,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY
+QUARANTINE_INVALID_RECORDS,Separate invalid records into a quarantine output,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY
+VALIDATE_SCHEMA,Validate incoming data against the schema contract,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY
+BACKFILL_LATE_RECORDS,Simulate processing late-arriving records,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY
+REVALIDATE_DATA_QUALITY,Rerun data quality validation,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY
+GENERATE_ALERT,Generate an incident alert,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY
+MANUAL_REVIEW,Request human investigation,False,True,BLOCKED,YES,LOCAL_SIMULATION_ONLY

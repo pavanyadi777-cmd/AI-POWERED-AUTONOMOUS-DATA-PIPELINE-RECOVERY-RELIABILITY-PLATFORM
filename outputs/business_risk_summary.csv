@@ -1,0 +1,6 @@
+business_risk,incident_count
+CRITICAL,1
+HIGH,1
+MEDIUM,2
+LOW,0
+UNKNOWN,0

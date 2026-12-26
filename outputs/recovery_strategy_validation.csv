@@ -1,0 +1,7 @@
+validation_test,status
+All six incident strategies defined,PASS
+All detected incident categories covered,PASS
+Rollback strategy available,PASS
+Human approval required,PASS
+No execution automatically authorized,PASS
+Selected operations are allowlisted,PASS

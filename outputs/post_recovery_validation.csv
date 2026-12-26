@@ -1,0 +1,6 @@
+recovery_plan_id,incident_id,validation_check,status,validation_phase
+NS-RP-BABC02AAFF9F,INC-01,Operation-specific validation criteria defined,PENDING,AFTER SIMULATION
+NS-RP-CD2D1B9FBFE4,INC-03,Operation-specific validation criteria defined,PENDING,AFTER SIMULATION
+NS-RP-0C8DA6356E8E,INC-02,Operation-specific validation criteria defined,PENDING,AFTER SIMULATION
+NS-RP-F7DED2A69DEE,INC-04,Operation-specific validation criteria defined,PENDING,AFTER SIMULATION
+NS-RP-3DB683EA644E,INC-05,Operation-specific validation criteria defined,PENDING,AFTER SIMULATION

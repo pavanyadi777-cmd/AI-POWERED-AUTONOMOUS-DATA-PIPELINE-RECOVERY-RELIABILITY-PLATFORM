@@ -1,0 +1,5 @@
+incident_id,incident_name,impact_type,financial_impact,exposure_status,aggregation_warning
+INC-02,Duplicate Batch After Retry,POTENTIAL REVENUE INFLATION,1070.35,QUANTIFIED OR ESTIMATED,Exposure may overlap with other incidents
+INC-03,Payment Reconciliation Mismatch,PAYMENT RECONCILIATION EXPOSURE,151261.8,QUANTIFIED OR ESTIMATED,Exposure may overlap with other incidents
+INC-04,Schema Drift,ESTIMATED REVENUE AND OPERATIONAL EXPOSURE,,NOT QUANTIFIABLE,Exposure may overlap with other incidents
+INC-05,Late-Arriving Data,POTENTIAL DELAYED REVENUE REPORTING,1407.54,QUANTIFIED OR ESTIMATED,Exposure may overlap with other incidents

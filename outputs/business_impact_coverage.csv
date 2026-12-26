@@ -1,0 +1,7 @@
+incident_id,incident_name,incident_detected,business_impact_assessed,coverage_status
+INC-01,Partial Load,True,False,REVIEW REQUIRED
+INC-02,Duplicate Batch After Retry,True,True,ASSESSED
+INC-03,Payment Reconciliation Mismatch,True,True,ASSESSED
+INC-04,Schema Drift,True,True,ASSESSED
+INC-05,Late-Arriving Data,True,True,ASSESSED
+INC-06,Data Quality Threshold Breach,False,False,NOT DETECTED

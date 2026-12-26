@@ -1,0 +1,2 @@
+total_order_records,late_records,affected_unique_orders,quantified_late_orders,late_percentage,potential_delayed_revenue,revenue_impact_percentage,potential_delayed_inventory_demand,affected_customers,affected_products,average_delay_days,maximum_delay_days,business_risk
+501,2,2,2,0.4,1407.54,0.49,12,2,2,3.5,4.0,MEDIUM

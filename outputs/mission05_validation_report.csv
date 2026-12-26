@@ -1,0 +1,11 @@
+validation_test,status
+All detected incidents have recovery plans,PASS
+Recovery plan identifiers are unique,PASS
+All plan fingerprints are valid,PASS
+Human approval is mandatory,PASS
+Approved candidates are allowlisted,PASS
+No automatic execution authorized,PASS
+No recovery executed during planning,PASS
+Original source integrity verified,PASS
+Audit records available for current plans,PASS
+Rollback strategy available for every plan,PASS

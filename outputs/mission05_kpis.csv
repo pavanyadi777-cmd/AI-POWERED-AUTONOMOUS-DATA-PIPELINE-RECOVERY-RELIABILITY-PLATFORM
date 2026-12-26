@@ -1,0 +1,2 @@
+total_detected_incidents,total_recovery_plans,approved_plans,rejected_plans,pending_approval_plans,blocked_plans,manual_review_plans,approved_simulation_candidates,critical_recovery_plans,allowed_recovery_operations,maximum_retry_limit,total_audit_events,validation_tests_passed,validation_tests_failed,executed_recovery_plans,source_integrity_verified
+5,5,0,0,0,5,0,0,2,0,2,15,10,0,0,True
