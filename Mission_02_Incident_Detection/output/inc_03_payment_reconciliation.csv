@@ -1,0 +1,238 @@
+incident_id,issue_type,order_id,payment_id,expected_amount,actual_amount,difference,severity,status,evidence,recommended_action
+INC-03,DUPLICATE_PAYMENT_ID,O00021,PAY00021,,,,High,DETECTED,Payment ID PAY00021 appears 2 times.,Verify the payment transaction in the source system and investigate the repeated record.
+INC-03,NO_PAYMENT_RECORD,O00351,,41.74,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00352,,444.01,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00353,,523.26,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00354,,666.0,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00355,,219.28,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00356,,162.76,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00357,,249.84,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00358,,35.46,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00359,,68.44,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00360,,101.21,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00361,,297.9,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00362,,628.75,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00363,,136.43,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00364,,853.23,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00365,,718.07,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00366,,812.59,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00367,,1611.1,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00368,,249.9,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00369,,89.48,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00370,,500.2,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00371,,359.57,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00372,,378.68,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00373,,994.18,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00374,,877.25,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00375,,623.24,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00376,,61.7,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00377,,338.85,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00378,,365.98,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00379,,288.53,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00380,,135.75,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00381,,604.8,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00382,,677.08,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00383,,11.59,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00384,,588.97,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00385,,244.53,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00386,,192.58,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00387,,870.85,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00388,,703.64,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00389,,233.95,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00390,,427.02,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00391,,540.43,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00392,,50.4,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00393,,1548.98,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00394,,1026.32,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00395,,260.38,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00396,,155.96,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00397,,940.74,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00398,,676.16,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00399,,906.88,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00400,,562.56,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00401,,554.51,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00402,,700.43,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00403,,170.89,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00404,,519.22,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00405,,471.1,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00406,,324.14,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00407,,1503.58,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00408,,1220.08,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00409,,202.06,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00410,,646.09,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00411,,449.86,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00412,,1647.37,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00413,,649.04,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00414,,226.78,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00415,,890.42,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00416,,461.7,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00417,,165.11,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00418,,983.29,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00419,,671.28,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00420,,1440.08,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00421,,136.99,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00422,,805.58,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00423,,280.72,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00424,,266.76,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00425,,633.83,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00426,,93.24,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00427,,664.56,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00428,,736.24,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00429,,491.13,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00430,,471.6,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00431,,307.2,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00432,,476.5,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00433,,929.22,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00434,,177.65,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00435,,1094.78,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00436,,316.5,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00437,,911.18,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00438,,408.06,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00439,,1078.89,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00440,,1435.85,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00441,,834.1,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00442,,201.01,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00443,,214.07,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00444,,265.41,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00445,,182.78,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00446,,293.22,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00447,,219.22,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00448,,1104.91,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00449,,595.08,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00450,,689.62,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00451,,1192.9,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00452,,1532.82,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00453,,199.27,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00454,,300.02,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00455,,291.73,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00456,,1904.48,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00457,,1298.88,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00458,,872.46,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00459,,387.0,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00460,,17.88,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00461,,330.34,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00462,,216.68,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00463,,1016.88,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00464,,921.2,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00465,,58.16,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00466,,97.84,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00467,,373.95,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00468,,62.59,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00469,,491.94,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00470,,140.83,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00471,,588.46,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00472,,74.12,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00473,,1199.16,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00474,,886.27,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00475,,757.92,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00476,,259.42,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00477,,1194.11,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00478,,579.15,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00479,,66.5,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00480,,742.54,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00481,,137.61,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00482,,1055.18,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00483,,1231.51,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00484,,213.86,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00485,,116.01,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00486,,731.81,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00487,,929.5,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00488,,526.96,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00489,,125.87,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00490,,449.24,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00491,,20.57,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00492,,1615.95,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00493,,402.44,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00494,,294.34,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00495,,203.13,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00496,,442.75,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00497,,690.22,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00498,,1895.97,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00499,,110.18,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,NO_PAYMENT_RECORD,O00500,,1421.5,,,Critical,DETECTED,No payment record exists for this order.,Check the payment source and investigate the missing payment record.
+INC-03,PENDING_PAYMENT,O00025,PAY00025,,750.45,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00026,PAY00026,,116.31,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00029,PAY00029,,139.0,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00032,PAY00032,,417.66,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00034,PAY00034,,669.96,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00035,PAY00035,,49.1,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00037,PAY00037,,879.52,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00042,PAY00042,,161.08,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00044,PAY00044,,344.1,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00047,PAY00047,,24.48,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00056,PAY00056,,401.68,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00064,PAY00064,,424.26,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00070,PAY00070,,607.51,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00073,PAY00073,,1308.34,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00088,PAY00088,,906.44,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00089,PAY00089,,515.7,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00091,PAY00091,,227.66,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00092,PAY00092,,297.99,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00098,PAY00098,,970.3,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00104,PAY00104,,926.48,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00106,PAY00106,,436.75,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00107,PAY00107,,646.37,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00111,PAY00111,,846.43,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00113,PAY00113,,605.45,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00114,PAY00114,,397.05,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00115,PAY00115,,151.12,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00116,PAY00116,,291.96,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00122,PAY00122,,666.98,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00126,PAY00126,,269.11,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00129,PAY00129,,540.62,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00132,PAY00132,,81.05,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00133,PAY00133,,630.27,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00134,PAY00134,,965.98,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00139,PAY00139,,813.09,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00140,PAY00140,,602.69,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00142,PAY00142,,127.86,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00144,PAY00144,,1863.98,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00152,PAY00152,,103.97,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00154,PAY00154,,1421.99,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00160,PAY00160,,491.87,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00162,PAY00162,,74.87,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00163,PAY00163,,508.47,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00166,PAY00166,,205.7,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00169,PAY00169,,136.88,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00176,PAY00176,,1377.96,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00183,PAY00183,,236.09,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00185,PAY00185,,566.78,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00186,PAY00186,,355.4,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00191,PAY00191,,852.84,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00198,PAY00198,,1218.19,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00204,PAY00204,,738.9,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00211,PAY00211,,650.05,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00212,PAY00212,,1037.1,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00221,PAY00221,,80.74,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00224,PAY00224,,1375.7,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00232,PAY00232,,514.9,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00242,PAY00242,,825.18,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00244,PAY00244,,821.44,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00247,PAY00247,,133.31,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00257,PAY00257,,587.84,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00260,PAY00260,,1195.44,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00261,PAY00261,,226.91,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00264,PAY00264,,601.61,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00265,PAY00265,,283.21,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00266,PAY00266,,585.84,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00268,PAY00268,,192.45,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00269,PAY00269,,186.95,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00274,PAY00274,,139.7,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00282,PAY00282,,148.69,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00283,PAY00283,,117.43,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00286,PAY00286,,212.38,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00289,PAY00289,,958.59,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00297,PAY00297,,761.52,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00298,PAY00298,,589.5,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00300,PAY00300,,283.36,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00302,PAY00302,,110.57,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00306,PAY00306,,73.58,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00308,PAY00308,,16.44,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00309,PAY00309,,419.85,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00318,PAY00318,,1272.71,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00328,PAY00328,,32.03,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00330,PAY00330,,216.5,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00333,PAY00333,,658.39,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00341,PAY00341,,219.04,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,PENDING_PAYMENT,O00347,PAY00347,,148.47,,Medium,DETECTED,Payment status is PENDING.,Check the payment gateway for the final transaction status.
+INC-03,AMOUNT_MISMATCH,O00011,,296.76,422.26,125.5,High,DETECTED,Payment difference exceeds tolerance of 0.01.,Verify the order calculation and payment transaction.
