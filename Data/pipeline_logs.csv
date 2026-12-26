@@ -1,0 +1,7 @@
+timestamp,run_id,stage,severity,error_code,message
+2026-12-26 01:18:00,RUN-001,load,ERROR,LOAD_PARTIAL,Expected 500 rows but only 320 rows committed to target.
+2026-12-26 02:12:00,RUN-002,load,WARN,DUPLICATE_BATCH,Retry detected previously processed order IDs in target.
+2026-12-26 03:09:00,RUN-003,reconciliation,ERROR,PAYMENT_VARIANCE,Successful payment count and order totals do not reconcile.
+2026-12-26 04:04:00,RUN-004,schema_check,ERROR,SCHEMA_DRIFT,Expected unit_price; source field arrived as unit_cost with changed type.
+2026-12-26 05:06:00,RUN-005,watermark,WARN,LATE_ARRIVAL,Records found with event dates earlier than last successful watermark.
+2026-12-26 06:08:00,RUN-006,quality_check,WARN,QUALITY_THRESHOLD,"Invalid dates, missing keys, and negative quantities exceeded threshold."

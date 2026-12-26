@@ -1,0 +1,7 @@
+run_id,rule_name,checked_count,failed_count,status
+RUN-001,row_count_match,500,180,FAILED
+RUN-002,unique_order_id,501,1,FAILED
+RUN-003,payment_reconciliation,500,17,FAILED
+RUN-004,schema_compatibility,8,1,FAILED
+RUN-005,watermark_compliance,500,2,WARNING
+RUN-006,valid_order_fields,500,8,FAILED

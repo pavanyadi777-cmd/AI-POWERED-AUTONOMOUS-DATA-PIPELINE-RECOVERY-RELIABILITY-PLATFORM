@@ -1,0 +1,7 @@
+run_id,pipeline_name,start_time,end_time,status,source_count,processed_count,rejected_count,loaded_count
+RUN-001,orders_pipeline,2026-12-26 01:00:00,2026-12-26 01:18:00,FAILED,500,500,0,320
+RUN-002,orders_pipeline,2026-12-26 02:00:00,2026-12-26 02:12:00,WARNING,500,501,0,501
+RUN-003,payments_pipeline,2026-12-26 03:00:00,2026-12-26 03:09:00,WARNING,500,350,0,350
+RUN-004,orders_pipeline,2026-12-26 04:00:00,2026-12-26 04:04:00,FAILED,500,0,0,0
+RUN-005,orders_pipeline,2026-12-26 05:00:00,2026-12-26 05:06:00,WARNING,500,500,0,500
+RUN-006,quality_pipeline,2026-12-26 06:00:00,2026-12-26 06:08:00,WARNING,500,500,8,492

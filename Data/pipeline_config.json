@@ -1,0 +1,29 @@
+{
+  "source_paths": {
+    "orders": "orders_batch.csv",
+    "payments": "payments_batch.csv",
+    "inventory": "inventory_snapshot.csv",
+    "pipeline_runs": "pipeline_runs.csv",
+    "pipeline_tasks": "pipeline_tasks.csv",
+    "pipeline_logs": "pipeline_logs.csv",
+    "data_quality_results": "data_quality_results.csv"
+  },
+  "expected_thresholds": {
+    "max_rejected_percentage": 2.0,
+    "payment_amount_variance": 0.01,
+    "late_arrival_watermark": "2026-12-19 00:00:00",
+    "minimum_successful_payment_rate": 0.95
+  },
+  "retry_limit": 2,
+  "allowed_recovery_operations": [
+    "quarantine_invalid_rows",
+    "deduplicate_staging_batch",
+    "replay_incremental_batch_to_temporary_target",
+    "controlled_late_data_backfill"
+  ],
+  "safety": {
+    "raw_inputs_read_only": true,
+    "human_approval_required": true,
+    "production_connections_allowed": false
+  }
+}
