@@ -1,0 +1,2 @@
+incident_id,order_id,occurrences,extra_duplicate_rows,severity,status,evidence,root_cause,recommended_action
+INC-02,O00101,2,1,High,DETECTED,Order ID O00101 appears 2 times in the batch.,Possible duplicate batch processing after a retry or timeout.,Verify batch history and business key. Deduplicate staging data using order_id after approval.
