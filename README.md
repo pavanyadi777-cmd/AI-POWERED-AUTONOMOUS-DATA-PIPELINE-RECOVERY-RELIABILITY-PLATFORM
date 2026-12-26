@@ -1,14 +1,7 @@
 # AI-Powered Autonomous Data Pipeline Recovery & Reliability Platform
 
-NorthStar Retail Analytics — Model Hackathon (Day 06, 26 December 2026). This repository implements observability, deterministic validation, AI-assisted root-cause diagnosis, human-gated recovery simulation, and acceptance testing for e-commerce data pipelines[cite: 6, 7, 8, 9, 10, 11, 12].
+NorthStar Retail Analytics — Model Hackathon (Day 06, 26 December 2026). This repository implements observability, deterministic validation, AI-assisted root-cause diagnosis, human-gated recovery simulation, and acceptance testing for e-commerce data pipelines
 
----
-
-## Architecture Diagram
-
-![NorthStar AI-Powered Autonomous Data Pipeline Architecture](architecture.png)
-
-*(Place the generated diagram image at `architecture.png` in the repo root, or update the path to `documentation/architecture.png` if you store docs in a subfolder.)*
 
 ---
 
