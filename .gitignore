@@ -4,3 +4,10 @@ secrets.*
 __pycache__/
 .venv/
 venv/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+*.pem
+.venv/

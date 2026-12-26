@@ -1,0 +1,2 @@
+total_tests,passed_tests,failed_tests,pass_percentage,completed_simulations,successful_rollback_tests,unresolved_conflicting_records,source_integrity_verified,mission_status
+8,2,6,25.0,0,0,0,True,REVIEW REQUIRED

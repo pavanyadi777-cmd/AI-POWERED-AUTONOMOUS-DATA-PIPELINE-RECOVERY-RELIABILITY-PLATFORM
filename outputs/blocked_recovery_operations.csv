@@ -1,0 +1,11 @@
+operation,operation_status,reason
+BYPASS_APPROVAL,BLOCKED,Destructive or unauthorized recovery operation
+DELETE_SOURCE_DATA,BLOCKED,Destructive or unauthorized recovery operation
+DISABLE_DATA_QUALITY,BLOCKED,Destructive or unauthorized recovery operation
+DROP_DATABASE,BLOCKED,Destructive or unauthorized recovery operation
+DROP_TABLE,BLOCKED,Destructive or unauthorized recovery operation
+EXECUTE_ARBITRARY_CODE,BLOCKED,Destructive or unauthorized recovery operation
+EXECUTE_ARBITRARY_SQL,BLOCKED,Destructive or unauthorized recovery operation
+MODIFY_PRODUCTION_DATABASE,BLOCKED,Destructive or unauthorized recovery operation
+OVERWRITE_SOURCE_DATA,BLOCKED,Destructive or unauthorized recovery operation
+TRUNCATE_TABLE,BLOCKED,Destructive or unauthorized recovery operation

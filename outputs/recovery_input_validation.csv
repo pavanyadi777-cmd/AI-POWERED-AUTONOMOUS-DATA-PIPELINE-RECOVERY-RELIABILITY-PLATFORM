@@ -1,0 +1,10 @@
+file_name,file_path,status
+Pipeline Observability,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/outputs/pipeline_observability_report.csv,AVAILABLE
+Incident Detection,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/outputs/incident_detection_report.csv,AVAILABLE
+AI Root Cause Analysis,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/outputs/final_root_cause_report.csv,AVAILABLE
+Business Impact Analysis,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/outputs/final_business_impact_report.csv,AVAILABLE
+Priority Business Incidents,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/outputs/priority_business_incidents.csv,AVAILABLE
+Pipeline Runs,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/pipeline_runs.csv,AVAILABLE
+Pipeline Tasks,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/pipeline_tasks.csv,AVAILABLE
+Pipeline Logs,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/pipeline_logs.csv,AVAILABLE
+Pipeline Configuration,/Users/gorlamandalanandasai/Desktop/DAY06_HACKATHON/data/pipeline_config.json,AVAILABLE

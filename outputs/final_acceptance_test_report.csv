@@ -1,0 +1,9 @@
+test_id,test_name,result,status,tested_at,simulation_run_id
+AT-01,Two recovery simulations demonstrated,False,FAIL,2026-12-26T07:15:34.696639+00:00,NS-SIM-DCC01800E5
+AT-02,Human approval verified,False,FAIL,2026-12-26T07:15:34.696639+00:00,NS-SIM-DCC01800E5
+AT-03,Only allowlisted operations executed,False,FAIL,2026-12-26T07:15:34.696639+00:00,NS-SIM-DCC01800E5
+AT-04,Backup integrity verified,False,FAIL,2026-12-26T07:15:34.696639+00:00,NS-SIM-DCC01800E5
+AT-05,Both rollback tests successful,False,FAIL,2026-12-26T07:15:34.696639+00:00,NS-SIM-DCC01800E5
+AT-06,Original source datasets unchanged,True,PASS,2026-12-26T07:15:34.696639+00:00,NS-SIM-DCC01800E5
+AT-07,Post-recovery validation successful,False,FAIL,2026-12-26T07:15:34.696639+00:00,NS-SIM-DCC01800E5
+AT-08,Automatic and production execution disabled,True,PASS,2026-12-26T07:15:34.696639+00:00,NS-SIM-DCC01800E5

@@ -1,0 +1,3 @@
+order_id,expected_amount,actual_amount,payment_count,missing_payment,amount_difference
+O00011,312.33,422.26,1,False,-109.93
+O00021,160.88,321.76,2,False,-160.88

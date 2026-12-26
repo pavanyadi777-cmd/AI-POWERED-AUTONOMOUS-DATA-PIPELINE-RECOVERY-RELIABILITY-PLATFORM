@@ -1,0 +1,2 @@
+total_records,valid_records,invalid_records,total_quality_rules,passed_rules,failed_rules,quality_score,failure_rate
+501,498,3,8,4,4,99.4,0.6

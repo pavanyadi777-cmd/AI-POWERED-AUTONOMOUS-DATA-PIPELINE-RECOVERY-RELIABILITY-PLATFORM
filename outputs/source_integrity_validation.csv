@@ -1,0 +1,10 @@
+file_name,integrity_status
+data_quality_results.csv,UNCHANGED
+inventory_snapshot.csv,UNCHANGED
+orders_batch.csv,UNCHANGED
+payments_batch.csv,UNCHANGED
+pipeline_config.json,UNCHANGED
+pipeline_logs.csv,UNCHANGED
+pipeline_runs.csv,UNCHANGED
+pipeline_tasks.csv,UNCHANGED
+schema_contract.json,UNCHANGED

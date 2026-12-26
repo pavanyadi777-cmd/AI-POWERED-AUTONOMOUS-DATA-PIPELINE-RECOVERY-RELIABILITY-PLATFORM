@@ -1,0 +1,7 @@
+incident_id,probable_root_cause,recommended_action
+INC-01,Pipeline interruption during the loading stage,Verify committed records and safely replay missing records
+INC-02,Batch retry without effective idempotency controls,Validate duplicate business keys and apply deduplication
+INC-03,Order and payment systems are not fully synchronized,Reconcile payment references and investigate mismatched amounts
+INC-04,Unexpected source schema or data type changes,Validate schema contract and quarantine incompatible records
+INC-05,Incremental loading excludes records older than the watermark,Review watermark and prepare controlled backfill
+INC-06,Incoming data violates configured quality rules,Quarantine invalid records and investigate failed rules

@@ -1,0 +1,2 @@
+column_name,expected_type,actual_type,schema_status
+order_date,datetime,str,TYPE MISMATCH

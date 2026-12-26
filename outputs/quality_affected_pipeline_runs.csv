@@ -1,0 +1,1 @@
+run_id,pipeline_name,duration_seconds,duration_minutes,rows_read,rows_written,rows_rejected,count_mismatch,mismatch_status,load_completion_pct,total_tasks,failed_tasks,failure_stage,incomplete_stages,error_count,warning_count,total_quality_failures,quality_failure_pct,error_messages,status,final_run_status

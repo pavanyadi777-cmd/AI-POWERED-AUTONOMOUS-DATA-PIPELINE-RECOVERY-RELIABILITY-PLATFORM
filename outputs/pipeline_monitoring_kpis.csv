@@ -1,0 +1,12 @@
+Metric,Value
+Total Pipeline Runs,6.0
+Healthy Runs,0.0
+Failed Runs,2.0
+Warning Runs,4.0
+Runs Needing Investigation,0.0
+Total Rows Read,3000.0
+Total Rows Written,2163.0
+Total Rejected Rows,8.0
+Total Unaccounted Rows,830.0
+Total Excess Rows,1.0
+Average Duration (Minutes),9.5

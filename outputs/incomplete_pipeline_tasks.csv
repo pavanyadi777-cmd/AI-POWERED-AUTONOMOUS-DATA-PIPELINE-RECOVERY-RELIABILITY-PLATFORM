@@ -1,0 +1,4 @@
+run_id,task_id,task_name,task_status,duration_seconds,rows_read,rows_written
+RUN-001,RUN-001-T4,load,FAILED,51,500,320
+RUN-004,RUN-004-T2,schema_check,FAILED,125,463,0
+RUN-006,RUN-006-T2,quality_check,WARNING,165,461,461

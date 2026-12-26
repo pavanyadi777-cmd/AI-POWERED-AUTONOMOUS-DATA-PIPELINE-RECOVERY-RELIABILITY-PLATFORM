@@ -1,0 +1,5 @@
+severity,incident_count
+CRITICAL,1
+HIGH,3
+MEDIUM,1
+LOW,0

@@ -1,0 +1,2 @@
+total_inventory_products,total_available_stock,affected_products,potential_duplicate_demand,potential_late_demand,critical_risk_products,high_risk_products,unknown_inventory_products,invalid_inventory_records
+60,14154,3,5.0,12.0,0,0,0,0

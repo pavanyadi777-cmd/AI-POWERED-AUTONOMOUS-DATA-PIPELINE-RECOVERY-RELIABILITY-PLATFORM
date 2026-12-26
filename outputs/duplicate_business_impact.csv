@@ -1,0 +1,2 @@
+total_order_records,affected_order_ids,excess_duplicate_records,quantified_duplicate_records,conflicting_order_ids,duplicate_percentage,potential_revenue_inflation,revenue_inflation_percentage,potential_excess_inventory_demand,affected_customers,affected_products,business_risk
+501,1,1,1,0,0.2,1070.35,0.37,5,1,1,MEDIUM

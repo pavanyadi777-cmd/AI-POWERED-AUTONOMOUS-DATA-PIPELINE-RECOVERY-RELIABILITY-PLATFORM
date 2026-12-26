@@ -1,0 +1,9 @@
+column_name,expected_type,actual_type,schema_status
+customer_id,string,str,COMPATIBLE
+discount,numeric,float64,COMPATIBLE
+order_date,datetime,str,TYPE MISMATCH
+order_id,string,str,COMPATIBLE
+product_id,string,str,COMPATIBLE
+quantity,integer,int64,COMPATIBLE
+source_system,string,str,COMPATIBLE
+unit_price,numeric,float64,COMPATIBLE

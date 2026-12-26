@@ -1,0 +1,2 @@
+recovery_mode,human_approval_required,automatic_execution_enabled,source_modification_allowed
+LOCAL_SIMULATION_ONLY,True,False,False

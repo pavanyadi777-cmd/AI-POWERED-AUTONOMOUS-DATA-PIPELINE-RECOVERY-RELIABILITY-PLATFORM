@@ -1,0 +1,4 @@
+product_id,available_stock,warehouse_count,duplicate_quantity,duplicate_orders,late_quantity,late_orders,inventory_available,stock_if_duplicate_deducted,stock_if_late_demand_applied,inventory_risk
+P0007,124,1,0.0,0.0,5.0,1.0,True,124.0,119.0,MEDIUM
+P0033,37,1,0.0,0.0,7.0,1.0,True,37.0,30.0,MEDIUM
+P0052,195,1,5.0,1.0,0.0,0.0,True,190.0,195.0,MEDIUM

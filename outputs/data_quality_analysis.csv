@@ -1,0 +1,7 @@
+run_id,rule_name,checked_count,failed_count,status,failure_percentage,threshold_percentage,threshold_status
+RUN-001,row_count_match,500,180,FAILED,36.0,60.0,WITHIN LIMIT
+RUN-002,unique_order_id,501,1,FAILED,0.2,60.0,WITHIN LIMIT
+RUN-003,payment_reconciliation,500,17,FAILED,3.4,60.0,WITHIN LIMIT
+RUN-004,schema_compatibility,8,1,FAILED,12.5,60.0,WITHIN LIMIT
+RUN-005,watermark_compliance,500,2,WARNING,0.4,60.0,WITHIN LIMIT
+RUN-006,valid_order_fields,500,8,FAILED,1.6,60.0,WITHIN LIMIT

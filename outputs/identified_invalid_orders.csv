@@ -1,0 +1,4 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,discount,source_system,quality_failure_reason
+O00021,C0041,P0030,2026-15-45,2,80.44,0.0,store,DQ07_INVALID_ORDER_DATE
+O00036,,P0028,2026-12-21,4,138.71,0.05,mobile,DQ02_MISSING_CUSTOMER_ID
+O00051,C0142,P0010,2026-12-22,-2,223.53,0.1,mobile,DQ04_INVALID_QUANTITY | DQ06_INVALID_DISCOUNT

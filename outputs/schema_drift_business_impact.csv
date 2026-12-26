@@ -1,0 +1,2 @@
+missing_columns,additional_columns,incompatible_columns,total_schema_issues,affected_critical_columns,invalid_type_checks,affected_pipeline_runs,unaccounted_records_in_affected_runs,estimated_revenue_exposure,schema_related_logs,business_risk
+0,0,1,1,1,1,0,,,0,HIGH

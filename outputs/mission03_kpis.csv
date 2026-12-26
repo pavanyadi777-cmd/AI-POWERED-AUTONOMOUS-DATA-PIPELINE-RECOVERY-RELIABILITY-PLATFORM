@@ -1,0 +1,9 @@
+metric,value
+Total Incidents Analysed,5.0
+AI Analysed Incidents,0.0
+Fallback Analysed Incidents,5.0
+Average Confidence Score,0.58
+Total Validation Tests,8.0
+Passed Tests,8.0
+Failed Tests,0.0
+Validation Pass Percentage,100.0

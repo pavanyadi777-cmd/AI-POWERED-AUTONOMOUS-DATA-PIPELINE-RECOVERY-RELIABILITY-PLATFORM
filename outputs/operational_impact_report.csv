@@ -1,0 +1,6 @@
+incident_id,business_area,operational_impact,potential_consequence,review_status
+INC-01,Sales Reporting,Incomplete pipeline loading,Delayed or incomplete dashboards,PENDING HUMAN REVIEW
+INC-02,Inventory Management,Duplicate order processing,Inflated demand and stock discrepancies,PENDING HUMAN REVIEW
+INC-03,Finance,Payment reconciliation mismatch,Additional financial reconciliation,PENDING HUMAN REVIEW
+INC-04,Data Engineering,Unexpected schema changes,Ingestion and reporting interruptions,PENDING HUMAN REVIEW
+INC-05,Inventory and Sales,Late-arriving order records,Delayed stock and revenue updates,PENDING HUMAN REVIEW

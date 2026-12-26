@@ -1,0 +1,11 @@
+metric,value
+Total Order Records,501.0
+Valid Unique Orders,499.0
+Total Baseline Order Revenue,288961.73
+Average Order Value,579.08
+Successful Payment Amount,137839.2
+Inventory Snapshot Units,14154.0
+Total Customers,166.0
+Total Products,61.0
+Invalid Order Records,1.0
+Conflicting Order IDs,0.0

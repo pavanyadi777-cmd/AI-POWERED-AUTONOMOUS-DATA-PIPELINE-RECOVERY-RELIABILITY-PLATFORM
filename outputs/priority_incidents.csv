@@ -1,0 +1,5 @@
+incident_id,incident_name,run_id,severity,triggered_rule,supporting_evidence,affected_records,incident_status,priority,incident_reference
+INC-01,Partial Pipeline Load,RUN-001,CRITICAL,Rows Read - Rows Written - Rows Rejected > 0,"Rows read: 500, Rows written: 320, Unaccounted records: 180, Unaccounted percentage: 36.00%, Failure stage: load",180.0,OPEN,1,NS-INC-001
+INC-02,Duplicate Batch After Retry,BATCH_LEVEL,HIGH,Duplicate order_id detected,"Affected order IDs: 1, Excess duplicate records: 1, Related log evidence: Retry detected previously processed order IDs in target.",1.0,OPEN,2,NS-INC-002
+INC-03,Payment Reconciliation Mismatch,BATCH_LEVEL,HIGH,"Missing, multiple or mismatched payments detected","Missing payments: 235, Multiple payment references: 1, Amount mismatches: 210, Payment difference: 150675.37",445.0,OPEN,2,NS-INC-003
+INC-04,Schema Drift,BATCH_LEVEL,HIGH,Incoming schema differs from expected schema,"Missing columns: [], Additional columns: [], Type errors: [{'column_name': 'order_date', 'expected_type': 'datetime', 'actual_type': 'str', 'invalid_records': 1}]",,OPEN,2,NS-INC-004
