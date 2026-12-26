@@ -1,0 +1,2 @@
+incident_id,run_id,pipeline_name,severity,rows_read,rows_written,missing_count,status,evidence,root_cause,recommended_action
+INC-01,RUN-001,orders_pipeline,Critical,500,320,180,DETECTED,Expected 500 rows but only 320 rows committed to target.,Partial failure during load stage,Inspect staging and target records. Require approval before controlled restart.
